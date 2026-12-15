@@ -50,6 +50,9 @@ jg-vpn-menu:openfortivpn
 
 # Other
 sqliterc:sqlite
+# pebble-sync's install.sh creates ~/.config/pebble-sync/config itself, so on a
+# new machine run install.sh, then: deploy.sh --force --target pebble-sync
+pebble-sync:pebble-sync.sh
 
 # Desktop files
 sublime-text-new-window:sublime-text
